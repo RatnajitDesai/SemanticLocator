@@ -1,0 +1,393 @@
+[
+  {
+    "frame-0": {
+      "meta": {
+        "frameId": "frame-0",
+        "frameName": "",
+        "frameUrl": "https://markets-uat.jpmorgan.com/jpmm/",
+        "frameChain": "",
+        "isFrame": false,
+        "playwrightTarget": {
+          "type": "page",
+          "selector": "https://markets-uat.jpmorgan.com/jpmm/"
+        }
+      },
+      "children": {
+        "frame-1": {
+          "meta": {
+            "type": "iframe",
+            "frameId": "frame-1",
+            "frameName": "mcp-app-view-mcphomepage",
+            "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+            "frameChain": "frame-1",
+            "isFrame": true,
+            "playwrightTarget": {
+              "type": "frame",
+              "selector": "mcp-app-view-mcphomepage"
+            }
+          },
+          "children": {
+            "n3176": {
+              "meta": {
+                "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[5]/div[1]/div[1]/div[1]/div[3]/button[1]",
+                "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[5]/div[1]/div[1]/div[1]/div[3]",
+                "tag": "button",
+                "text": "VIEW FULL CALENDAR",
+                "attrs": {
+                  "data-dpa-asset-meta-component_id": "l2-economiccalendar",
+                  "data-dpa-asset-meta-component_version": "1.0",
+                  "id": "-view",
+                  "data-dpa-event.execute.origin_label": "View Full Calendar",
+                  "type": "button",
+                  "class": "saltButton saltButton-primary saltButton-solid saltButton-neutral mcp-cta "
+                },
+                "formAttrs": {
+                  "type": "button"
+                },
+                "rect": {
+                  "x": 660.5,
+                  "y": 1315.578125,
+                  "width": 153.125,
+                  "height": 28
+                },
+                "visible": true,
+                "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.economiccalendar > div.salt-provider > div.mcpTheme > div#l2-economiccalendar > div.saltFlexLayout > button#-view",
+                "local_id": "n3176",
+                "state": {
+                  "disabled": false,
+                  "tabindex": 0,
+                  "display": "flex",
+                  "visibility": "visible"
+                },
+                "style": {
+                  "color": "rgb(255, 255, 255)",
+                  "backgroundColor": "rgb(0, 130, 151)",
+                  "fontSize": "12px",
+                  "fontWeight": "600",
+                  "display": "flex",
+                  "visibility": "visible"
+                },
+                "hierarchy": {
+                  "depth": 16,
+                  "siblingIndex": 0,
+                  "isShadow": false
+                },
+                "frameId": "frame-1",
+                "frameChain": "frame-1"
+              },
+              "children": {}
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "frame-0": {
+      "meta": {
+        "frameId": "frame-0",
+        "frameName": "",
+        "frameUrl": "https://markets-uat.jpmorgan.com/jpmm/",
+        "frameChain": "",
+        "isFrame": false,
+        "playwrightTarget": {
+          "type": "page",
+          "selector": "https://markets-uat.jpmorgan.com/jpmm/"
+        }
+      },
+      "children": {
+        "frame-1": {
+          "meta": {
+            "type": "iframe",
+            "frameId": "frame-1",
+            "frameName": "mcp-app-view-mcphomepage",
+            "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+            "frameChain": "frame-1",
+            "isFrame": true,
+            "playwrightTarget": {
+              "type": "frame",
+              "selector": "mcp-app-view-mcphomepage"
+            }
+          },
+          "children": {
+            "n3167": {
+              "meta": {
+                "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[5]/div[1]/div[1]/div[1]",
+                "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[5]/div[1]/div[1]",
+                "tag": "div",
+                "text": "Research Economic Calendar\nView upcoming market and economic events with JPM forecasts.\nVIEW FULL CALENDAR\n23 Nov - 29 Nov 2025\nTime\nCountry\nEvent\nReport Period\nForecast\nMon 24 Nov\n09:00 UTC\nGermany\nI\u2026",
+                "attrs": {
+                  "data-testid": "economic-calendar-component",
+                  "id": "l2-economiccalendar",
+                  "data-dpa-asset-meta-component_id": "l2-economiccalendar",
+                  "data-dpa-asset-meta-component_version": "1.0",
+                  "class": "economicCalendar mcp-flex__column--auto "
+                },
+                "formAttrs": {},
+                "rect": {
+                  "x": 660.5,
+                  "y": 1244.578125,
+                  "width": 564.5,
+                  "height": 559
+                },
+                "visible": true,
+                "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.economiccalendar > div.salt-provider > div.mcpTheme > div#l2-economiccalendar",
+                "local_id": "n3167",
+                "state": {
+                  "tabindex": -1,
+                  "display": "flex",
+                  "visibility": "visible"
+                },
+                "style": {
+                  "color": "rgb(0, 0, 0)",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "fontSize": "14px",
+                  "fontWeight": "600",
+                  "display": "flex",
+                  "visibility": "visible"
+                },
+                "hierarchy": {
+                  "depth": 14,
+                  "siblingIndex": 0,
+                  "isShadow": false
+                },
+                "frameId": "frame-1",
+                "frameChain": "frame-1"
+              },
+              "children": {}
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "frame-0": {
+      "meta": {
+        "frameId": "frame-0",
+        "frameName": "",
+        "frameUrl": "https://markets-uat.jpmorgan.com/jpmm/",
+        "frameChain": "",
+        "isFrame": false,
+        "playwrightTarget": {
+          "type": "page",
+          "selector": "https://markets-uat.jpmorgan.com/jpmm/"
+        }
+      },
+      "children": {
+        "frame-1": {
+          "meta": {
+            "type": "iframe",
+            "frameId": "frame-1",
+            "frameName": "mcp-app-view-mcphomepage",
+            "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+            "frameChain": "frame-1",
+            "isFrame": true,
+            "playwrightTarget": {
+              "type": "frame",
+              "selector": "mcp-app-view-mcphomepage"
+            }
+          },
+          "children": {
+            "n3941": {
+              "meta": {
+                "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[7]/div[1]/div[1]",
+                "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[7]/div[1]",
+                "tag": "div",
+                "text": "Execute FX & Precious Metals ECN Volume Heatmap\nA comprehensive market view of current and historical trading volumes across a range of CCY and Precious Metals ECN pairs, with up to 6 months of histor\u2026",
+                "attrs": {
+                  "class": "mcpTheme mcpTheme__font light mcpTheme__widget--container-column   "
+                },
+                "formAttrs": {},
+                "rect": {
+                  "x": 660.5,
+                  "y": 2425.578125,
+                  "width": 564.5,
+                  "height": 527
+                },
+                "visible": true,
+                "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.fxheatmap > div.salt-provider > div.mcpTheme",
+                "local_id": "n3941",
+                "state": {
+                  "tabindex": -1,
+                  "display": "block",
+                  "visibility": "visible"
+                },
+                "style": {
+                  "color": "rgb(0, 0, 0)",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "fontSize": "14px",
+                  "fontWeight": "600",
+                  "display": "block",
+                  "visibility": "visible"
+                },
+                "hierarchy": {
+                  "depth": 13,
+                  "siblingIndex": 0,
+                  "isShadow": false
+                },
+                "frameId": "frame-1",
+                "frameChain": "frame-1"
+              },
+              "children": {}
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "frame-0": {
+      "meta": {
+        "frameId": "frame-0",
+        "frameName": "",
+        "frameUrl": "https://markets-uat.jpmorgan.com/jpmm/",
+        "frameChain": "",
+        "isFrame": false,
+        "playwrightTarget": {
+          "type": "page",
+          "selector": "https://markets-uat.jpmorgan.com/jpmm/"
+        }
+      },
+      "children": {
+        "frame-1": {
+          "meta": {
+            "type": "iframe",
+            "frameId": "frame-1",
+            "frameName": "mcp-app-view-mcphomepage",
+            "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+            "frameChain": "frame-1",
+            "isFrame": true,
+            "playwrightTarget": {
+              "type": "frame",
+              "selector": "mcp-app-view-mcphomepage"
+            }
+          },
+          "children": {
+            "n4684": {
+              "meta": {
+                "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[10]/div[1]/div[1]",
+                "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[10]/div[1]",
+                "tag": "div",
+                "text": "Beta One Global Portfolio Trading\nDiscover credit portfolio trading solutions with indicative pricing, advanced analytics, and optimization tools, allowing you to build baskets and analyze your portfo\u2026",
+                "attrs": {
+                  "class": "mcpTheme mcpTheme__font light mcpTheme__widget--container-column   "
+                },
+                "formAttrs": {},
+                "rect": {
+                  "x": 660.5,
+                  "y": 3285.578125,
+                  "width": 564.5,
+                  "height": 301.46875
+                },
+                "visible": true,
+                "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.beta_one_portfolio_trading > div.salt-provider > div.mcpTheme",
+                "local_id": "n4684",
+                "state": {
+                  "tabindex": -1,
+                  "display": "block",
+                  "visibility": "visible"
+                },
+                "style": {
+                  "color": "rgb(0, 0, 0)",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "fontSize": "14px",
+                  "fontWeight": "600",
+                  "display": "block",
+                  "visibility": "visible"
+                },
+                "hierarchy": {
+                  "depth": 13,
+                  "siblingIndex": 0,
+                  "isShadow": false
+                },
+                "frameId": "frame-1",
+                "frameChain": "frame-1"
+              },
+              "children": {}
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "frame-0": {
+      "meta": {
+        "frameId": "frame-0",
+        "frameName": "",
+        "frameUrl": "https://markets-uat.jpmorgan.com/jpmm/",
+        "frameChain": "",
+        "isFrame": false,
+        "playwrightTarget": {
+          "type": "page",
+          "selector": "https://markets-uat.jpmorgan.com/jpmm/"
+        }
+      },
+      "children": {
+        "frame-1": {
+          "meta": {
+            "type": "iframe",
+            "frameId": "frame-1",
+            "frameName": "mcp-app-view-mcphomepage",
+            "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+            "frameChain": "frame-1",
+            "isFrame": true,
+            "playwrightTarget": {
+              "type": "frame",
+              "selector": "mcp-app-view-mcphomepage"
+            }
+          },
+          "children": {
+            "n3942": {
+              "meta": {
+                "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[7]/div[1]/div[1]/div[1]",
+                "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[7]/div[1]/div[1]",
+                "tag": "div",
+                "text": "Execute FX & Precious Metals ECN Volume Heatmap\nA comprehensive market view of current and historical trading volumes across a range of CCY and Precious Metals ECN pairs, with up to 6 months of histor\u2026",
+                "attrs": {
+                  "data-testid": "heatmap-component",
+                  "id": "heatmap",
+                  "data-dpa-asset-meta-component_id": "l2-fxheatmap",
+                  "data-dpa-asset-meta-component_version": "1.0",
+                  "class": "heatmap mcp-flex__column--auto "
+                },
+                "formAttrs": {},
+                "rect": {
+                  "x": 660.5,
+                  "y": 2425.578125,
+                  "width": 564.5,
+                  "height": 527
+                },
+                "visible": true,
+                "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.fxheatmap > div.salt-provider > div.mcpTheme > div#heatmap",
+                "local_id": "n3942",
+                "state": {
+                  "tabindex": -1,
+                  "display": "flex",
+                  "visibility": "visible"
+                },
+                "style": {
+                  "color": "rgb(0, 0, 0)",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "fontSize": "14px",
+                  "fontWeight": "600",
+                  "display": "flex",
+                  "visibility": "visible"
+                },
+                "hierarchy": {
+                  "depth": 14,
+                  "siblingIndex": 0,
+                  "isShadow": false
+                },
+                "frameId": "frame-1",
+                "frameChain": "frame-1"
+              },
+              "children": {}
+            }
+          }
+        }
+      }
+    }
+  }
+]

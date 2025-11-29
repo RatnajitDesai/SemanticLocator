@@ -1,0 +1,591 @@
+"You are a QA assistant. Use the provided DOM context and query to generate the best Playwright locator. Return JSON with: locator, justification.
+Context: ```{
+  "nodes": [
+    {
+      "node_id": "n42",
+      "frameChain": [
+        "frame-1"
+      ],
+      "hierarchy": [
+        {
+          "node_id": "frame-0",
+          "metadata": {
+            "frameId": "frame-0",
+            "frameName": "",
+            "frameUrl": "https://markets-uat.jpmorgan.com/jpmm/",
+            "frameChain": "",
+            "isFrame": false,
+            "playwrightTarget": {
+              "type": "page",
+              "selector": "https://markets-uat.jpmorgan.com/jpmm/"
+            }
+          }
+        },
+        {
+          "node_id": "frame-1",
+          "metadata": {
+            "type": "iframe",
+            "frameId": "frame-1",
+            "frameName": "mcp-app-view-mcphomepage",
+            "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+            "frameChain": "frame-1",
+            "isFrame": true,
+            "playwrightTarget": {
+              "type": "frame",
+              "selector": "mcp-app-view-mcphomepage"
+            }
+          }
+        },
+        {
+          "node_id": "n42",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[2]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[2]",
+            "tag": "div",
+            "text": "Research",
+            "attrs": {
+              "id": "research-tab",
+              "data-testid": "research-tab",
+              "class": "saltFlexItem toolbarButtonWrapper"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 326.171875,
+              "y": 120,
+              "width": 270.171875,
+              "height": 44
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.saltFlexLayout > div#research-tab",
+            "local_id": "n42",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 15,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          }
+        }
+      ],
+      "metadata": {
+        "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[2]/div[2]",
+        "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[2]",
+        "tag": "div",
+        "text": "Research",
+        "attrs": {
+          "id": "research-tab",
+          "data-testid": "research-tab",
+          "class": "saltFlexItem toolbarButtonWrapper"
+        },
+        "formAttrs": {},
+        "rect": {
+          "x": 326.171875,
+          "y": 120,
+          "width": 270.171875,
+          "height": 44
+        },
+        "visible": true,
+        "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.saltFlexLayout > div#research-tab",
+        "local_id": "n42",
+        "state": {
+          "tabindex": -1,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "style": {
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "14px",
+          "fontWeight": "600",
+          "display": "block",
+          "visibility": "visible"
+        },
+        "hierarchy": {
+          "depth": 15,
+          "siblingIndex": 1,
+          "isShadow": false
+        },
+        "frameId": "frame-1",
+        "frameChain": "frame-1"
+      }
+    },
+    {
+      "node_id": "n3055",
+      "frameChain": [
+        "frame-1"
+      ],
+      "hierarchy": [
+        {
+          "node_id": "frame-0",
+          "metadata": {
+            "frameId": "frame-0",
+            "frameName": "",
+            "frameUrl": "https://markets-uat.jpmorgan.com/jpmm/",
+            "frameChain": "",
+            "isFrame": false,
+            "playwrightTarget": {
+              "type": "page",
+              "selector": "https://markets-uat.jpmorgan.com/jpmm/"
+            }
+          }
+        },
+        {
+          "node_id": "frame-1",
+          "metadata": {
+            "type": "iframe",
+            "frameId": "frame-1",
+            "frameName": "mcp-app-view-mcphomepage",
+            "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+            "frameChain": "frame-1",
+            "isFrame": true,
+            "playwrightTarget": {
+              "type": "frame",
+              "selector": "mcp-app-view-mcphomepage"
+            }
+          }
+        },
+        {
+          "node_id": "n3055",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[2]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[2]/ul[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[2]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[2]",
+            "tag": "ul",
+            "text": "Text Parsing & Spreadsheet upload assistant\nMulti row list ticket functionality\nRFQ blotter up to 1 week's worth of trade history\nvCon support for post trade confirmation\nCustom trade report",
+            "attrs": {},
+            "formAttrs": {},
+            "rect": {
+              "x": 660.5,
+              "y": 707.578125,
+              "width": 297.03125,
+              "height": 85
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.execute_repo_electronic_trading > div.salt-provider > div.mcpTheme > div#execute-tile > div.saltFlexLayout > div.saltFlexItem > div.saltFlexLayout > div.saltFlexItem > ul",
+            "local_id": "n3055",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 19,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          }
+        }
+      ],
+      "metadata": {
+        "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[2]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[2]/ul[1]",
+        "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[2]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[2]",
+        "tag": "ul",
+        "text": "Text Parsing & Spreadsheet upload assistant\nMulti row list ticket functionality\nRFQ blotter up to 1 week's worth of trade history\nvCon support for post trade confirmation\nCustom trade report",
+        "attrs": {},
+        "formAttrs": {},
+        "rect": {
+          "x": 660.5,
+          "y": 707.578125,
+          "width": 297.03125,
+          "height": 85
+        },
+        "visible": true,
+        "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.execute_repo_electronic_trading > div.salt-provider > div.mcpTheme > div#execute-tile > div.saltFlexLayout > div.saltFlexItem > div.saltFlexLayout > div.saltFlexItem > ul",
+        "local_id": "n3055",
+        "state": {
+          "tabindex": -1,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "style": {
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "14px",
+          "fontWeight": "600",
+          "display": "block",
+          "visibility": "visible"
+        },
+        "hierarchy": {
+          "depth": 19,
+          "siblingIndex": 0,
+          "isShadow": false
+        },
+        "frameId": "frame-1",
+        "frameChain": "frame-1"
+      }
+    },
+    {
+      "node_id": "n4703",
+      "frameChain": [
+        "frame-1"
+      ],
+      "hierarchy": [
+        {
+          "node_id": "frame-0",
+          "metadata": {
+            "frameId": "frame-0",
+            "frameName": "",
+            "frameUrl": "https://markets-uat.jpmorgan.com/jpmm/",
+            "frameChain": "",
+            "isFrame": false,
+            "playwrightTarget": {
+              "type": "page",
+              "selector": "https://markets-uat.jpmorgan.com/jpmm/"
+            }
+          }
+        },
+        {
+          "node_id": "frame-1",
+          "metadata": {
+            "type": "iframe",
+            "frameId": "frame-1",
+            "frameName": "mcp-app-view-mcphomepage",
+            "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+            "frameChain": "frame-1",
+            "isFrame": true,
+            "playwrightTarget": {
+              "type": "frame",
+              "selector": "mcp-app-view-mcphomepage"
+            }
+          }
+        },
+        {
+          "node_id": "n4703",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[10]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[2]/ul[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[10]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[2]",
+            "tag": "ul",
+            "text": "Confidentiality\nPortfolio Profiling\nIndicative Real Time Pricing\nBasket Builder\nBond TRS Analytics",
+            "attrs": {},
+            "formAttrs": {},
+            "rect": {
+              "x": 954.75,
+              "y": 3458.578125,
+              "width": 177.03125,
+              "height": 85
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.beta_one_portfolio_trading > div.salt-provider > div.mcpTheme > div#execute-tile > div.saltFlexLayout > div.saltFlexItem > div.saltFlexLayout > div.saltFlexItem > ul",
+            "local_id": "n4703",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 19,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          }
+        }
+      ],
+      "metadata": {
+        "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[10]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[2]/ul[1]",
+        "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[10]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[2]",
+        "tag": "ul",
+        "text": "Confidentiality\nPortfolio Profiling\nIndicative Real Time Pricing\nBasket Builder\nBond TRS Analytics",
+        "attrs": {},
+        "formAttrs": {},
+        "rect": {
+          "x": 954.75,
+          "y": 3458.578125,
+          "width": 177.03125,
+          "height": 85
+        },
+        "visible": true,
+        "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.beta_one_portfolio_trading > div.salt-provider > div.mcpTheme > div#execute-tile > div.saltFlexLayout > div.saltFlexItem > div.saltFlexLayout > div.saltFlexItem > ul",
+        "local_id": "n4703",
+        "state": {
+          "tabindex": -1,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "style": {
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "14px",
+          "fontWeight": "600",
+          "display": "block",
+          "visibility": "visible"
+        },
+        "hierarchy": {
+          "depth": 19,
+          "siblingIndex": 0,
+          "isShadow": false
+        },
+        "frameId": "frame-1",
+        "frameChain": "frame-1"
+      }
+    },
+    {
+      "node_id": "n4754",
+      "frameChain": [
+        "frame-1"
+      ],
+      "hierarchy": [
+        {
+          "node_id": "frame-0",
+          "metadata": {
+            "frameId": "frame-0",
+            "frameName": "",
+            "frameUrl": "https://markets-uat.jpmorgan.com/jpmm/",
+            "frameChain": "",
+            "isFrame": false,
+            "playwrightTarget": {
+              "type": "page",
+              "selector": "https://markets-uat.jpmorgan.com/jpmm/"
+            }
+          }
+        },
+        {
+          "node_id": "frame-1",
+          "metadata": {
+            "type": "iframe",
+            "frameId": "frame-1",
+            "frameName": "mcp-app-view-mcphomepage",
+            "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+            "frameChain": "frame-1",
+            "isFrame": true,
+            "playwrightTarget": {
+              "type": "frame",
+              "selector": "mcp-app-view-mcphomepage"
+            }
+          }
+        },
+        {
+          "node_id": "n4754",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[12]/div[1]/div[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[12]/div[1]",
+            "tag": "div",
+            "text": "CDS Analyzer Option Pricer\nOption Pricer leverages advanced algorithms to deliver precise pricing, ensuring accuracy and efficiency in options trading.\nACCESS REQUESTED\nP&L\nThe P&L feature offers a de\u2026",
+            "attrs": {
+              "class": "carouselRoot"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 660.5,
+              "y": 3955.359375,
+              "width": 564.5,
+              "height": 419.703125
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.cds_analyzer > div.salt-theme > div.carouselRoot",
+            "local_id": "n4754",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 13,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          }
+        }
+      ],
+      "metadata": {
+        "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[12]/div[1]/div[1]",
+        "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[12]/div[1]",
+        "tag": "div",
+        "text": "CDS Analyzer Option Pricer\nOption Pricer leverages advanced algorithms to deliver precise pricing, ensuring accuracy and efficiency in options trading.\nACCESS REQUESTED\nP&L\nThe P&L feature offers a de\u2026",
+        "attrs": {
+          "class": "carouselRoot"
+        },
+        "formAttrs": {},
+        "rect": {
+          "x": 660.5,
+          "y": 3955.359375,
+          "width": 564.5,
+          "height": 419.703125
+        },
+        "visible": true,
+        "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.cds_analyzer > div.salt-theme > div.carouselRoot",
+        "local_id": "n4754",
+        "state": {
+          "tabindex": -1,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "style": {
+          "color": "rgb(22, 22, 22)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "display": "block",
+          "visibility": "visible"
+        },
+        "hierarchy": {
+          "depth": 13,
+          "siblingIndex": 0,
+          "isShadow": false
+        },
+        "frameId": "frame-1",
+        "frameChain": "frame-1"
+      }
+    },
+    {
+      "node_id": "n2895",
+      "frameChain": [
+        "frame-1"
+      ],
+      "hierarchy": [
+        {
+          "node_id": "frame-0",
+          "metadata": {
+            "frameId": "frame-0",
+            "frameName": "",
+            "frameUrl": "https://markets-uat.jpmorgan.com/jpmm/",
+            "frameChain": "",
+            "isFrame": false,
+            "playwrightTarget": {
+              "type": "page",
+              "selector": "https://markets-uat.jpmorgan.com/jpmm/"
+            }
+          }
+        },
+        {
+          "node_id": "frame-1",
+          "metadata": {
+            "type": "iframe",
+            "frameId": "frame-1",
+            "frameName": "mcp-app-view-mcphomepage",
+            "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+            "frameChain": "frame-1",
+            "isFrame": true,
+            "playwrightTarget": {
+              "type": "frame",
+              "selector": "mcp-app-view-mcphomepage"
+            }
+          }
+        },
+        {
+          "node_id": "n2895",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[2]/div[1]/div[1]/div[19]/div[1]/div[3]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[2]/div[1]/div[1]/div[19]/div[1]",
+            "tag": "div",
+            "text": "Equity Strategy: Earnings Season TrackerMislav Matejka, CFA,\u00a0Prabhav Bhadani, CFA\u00a0+\u00a012 years ago",
+            "attrs": {
+              "class": "articleFeedFooter"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "visible": false,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.article-stack-content > div > div.marketsInsightsResearch > div.__articleStackRoot__100om > div#GPS-994573584-0 > div.commentaryContent > div.articleFeedFooter",
+            "local_id": "n2895",
+            "state": {
+              "tabindex": -1,
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 20,
+              "siblingIndex": 2,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          }
+        }
+      ],
+      "metadata": {
+        "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[2]/div[1]/div[1]/div[19]/div[1]/div[3]",
+        "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[2]/div[1]/div[1]/div[19]/div[1]",
+        "tag": "div",
+        "text": "Equity Strategy: Earnings Season TrackerMislav Matejka, CFA,\u00a0Prabhav Bhadani, CFA\u00a0+\u00a012 years ago",
+        "attrs": {
+          "class": "articleFeedFooter"
+        },
+        "formAttrs": {},
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "visible": false,
+        "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.article-stack-content > div > div.marketsInsightsResearch > div.__articleStackRoot__100om > div#GPS-994573584-0 > div.commentaryContent > div.articleFeedFooter",
+        "local_id": "n2895",
+        "state": {
+          "tabindex": -1,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        "style": {
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "14px",
+          "fontWeight": "600",
+          "display": "flex",
+          "visibility": "visible"
+        },
+        "hierarchy": {
+          "depth": 20,
+          "siblingIndex": 2,
+          "isShadow": false
+        },
+        "frameId": "frame-1",
+        "frameChain": "frame-1"
+      }
+    }
+  ]
+}``
