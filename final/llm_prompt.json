@@ -1,12 +1,10 @@
 "You are a QA assistant. Use the provided DOM context and query to generate the best Playwright locator. Return JSON with: locator, justification.
-Context: ```{
-  "nodes": [
+query: "Click on button tab next to Sales & Trading"
+Context: ```
+{
+  "context_subtrees": [
     {
-      "node_id": "n42",
-      "frameChain": [
-        "frame-1"
-      ],
-      "hierarchy": [
+      "node_chain": [
         {
           "node_id": "frame-0",
           "metadata": {
@@ -35,6 +33,196 @@ Context: ```{
               "selector": "mcp-app-view-mcphomepage"
             }
           }
+        },
+        {
+          "node_id": "n41",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[2]/div[1]/button[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+            "tag": "button",
+            "text": "Sales & Trading",
+            "attrs": {
+              "data-testid": "sales-trading-btn",
+              "id": "-sales.trading",
+              "data-dpa-asset-meta-component_id": "l2-markets_feed_unified",
+              "data-dpa-asset-meta-component_version": "1.0",
+              "data-dpa-event.execute.origin_label": "Sales & Trading",
+              "type": "button",
+              "class": "saltButton saltButton-secondary saltButton-transparent saltButton-neutral"
+            },
+            "formAttrs": {
+              "type": "button"
+            },
+            "rect": {
+              "x": 48,
+              "y": 120,
+              "width": 270.171875,
+              "height": 44
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.saltFlexLayout > div#st-tab > button#-sales.trading",
+            "local_id": "n41",
+            "state": {
+              "disabled": false,
+              "tabindex": 0,
+              "display": "inline-flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "600",
+              "display": "inline-flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 16,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          }
+        }
+      ],
+      "siblings": [
+        {
+          "node_id": "n3004",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]",
+            "tag": "div",
+            "text": "",
+            "attrs": {
+              "aria-atomic": "true",
+              "aria-live": "assertive"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 47,
+              "y": 119,
+              "width": 1,
+              "height": 1
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div",
+            "local_id": "n3004",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 11,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "overlapping_or_nearby"
+        },
+        {
+          "node_id": "n1",
+          "metadata": {
+            "xpath": "/html[1]/head[1]",
+            "parent_xpath": "/html[1]",
+            "tag": "head",
+            "text": "/* Style applied to the root element */\n.saltInput {\n  align-items: center;\n  background: var(--saltInput-background, var(--input-background));\n  border-radius: var(--salt-palette-corner-weak, 0);\n  c\u2026",
+            "attrs": {},
+            "formAttrs": {},
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "visible": false,
+            "path": "html#mcp-layout > head",
+            "local_id": "n1",
+            "state": {
+              "tabindex": -1,
+              "display": "none",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "none",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 2,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
+        },
+        {
+          "node_id": "n1003",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[38]/div[1]/div[1]/div[2]/div[1]/button[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[38]/div[1]/div[1]/div[2]/div[1]",
+            "tag": "button",
+            "text": "",
+            "attrs": {
+              "id": "GPS-995083624-0",
+              "data-dpa-asset-meta-component_id": "l2-markets_feed_unified-s&t",
+              "data-dpa-asset-meta-component_version": "1.0",
+              "data-testid": "copy-button",
+              "data-dpa-event.execute.origin_label": "Copy Link",
+              "type": "button",
+              "class": "saltButton saltButton-secondary saltButton-transparent saltButton-neutral __linkedIcon__12v8c linkedIcon"
+            },
+            "formAttrs": {
+              "type": "button"
+            },
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "visible": false,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.article-stack-content > div > div.marketsInsightsST > div#sales-trading-wrapper > a#GPS-995083624-0 > div.commentaryContent > div.saltFlexLayout > div.saltFlexLayout > div.saltFlexItem > button#GPS-995083624-0",
+            "local_id": "n1003",
+            "state": {
+              "disabled": false,
+              "tabindex": 0,
+              "display": "none",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "600",
+              "display": "none",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 23,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
         },
         {
           "node_id": "n42",
@@ -78,334 +266,125 @@ Context: ```{
             },
             "frameId": "frame-1",
             "frameChain": "frame-1"
-          }
-        }
-      ],
-      "metadata": {
-        "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[2]/div[2]",
-        "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[2]",
-        "tag": "div",
-        "text": "Research",
-        "attrs": {
-          "id": "research-tab",
-          "data-testid": "research-tab",
-          "class": "saltFlexItem toolbarButtonWrapper"
-        },
-        "formAttrs": {},
-        "rect": {
-          "x": 326.171875,
-          "y": 120,
-          "width": 270.171875,
-          "height": 44
-        },
-        "visible": true,
-        "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.saltFlexLayout > div#research-tab",
-        "local_id": "n42",
-        "state": {
-          "tabindex": -1,
-          "display": "block",
-          "visibility": "visible"
-        },
-        "style": {
-          "color": "rgb(0, 0, 0)",
-          "backgroundColor": "rgba(0, 0, 0, 0)",
-          "fontSize": "14px",
-          "fontWeight": "600",
-          "display": "block",
-          "visibility": "visible"
-        },
-        "hierarchy": {
-          "depth": 15,
-          "siblingIndex": 1,
-          "isShadow": false
-        },
-        "frameId": "frame-1",
-        "frameChain": "frame-1"
-      }
-    },
-    {
-      "node_id": "n3055",
-      "frameChain": [
-        "frame-1"
-      ],
-      "hierarchy": [
-        {
-          "node_id": "frame-0",
-          "metadata": {
-            "frameId": "frame-0",
-            "frameName": "",
-            "frameUrl": "https://markets-uat.jpmorgan.com/jpmm/",
-            "frameChain": "",
-            "isFrame": false,
-            "playwrightTarget": {
-              "type": "page",
-              "selector": "https://markets-uat.jpmorgan.com/jpmm/"
-            }
-          }
+          },
+          "spatial_relation": "right_of"
         },
         {
-          "node_id": "frame-1",
+          "node_id": "n44",
           "metadata": {
-            "type": "iframe",
-            "frameId": "frame-1",
-            "frameName": "mcp-app-view-mcphomepage",
-            "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
-            "frameChain": "frame-1",
-            "isFrame": true,
-            "playwrightTarget": {
-              "type": "frame",
-              "selector": "mcp-app-view-mcphomepage"
-            }
-          }
-        },
-        {
-          "node_id": "n3055",
-          "metadata": {
-            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[2]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[2]/ul[1]",
-            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[2]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[2]",
-            "tag": "ul",
-            "text": "Text Parsing & Spreadsheet upload assistant\nMulti row list ticket functionality\nRFQ blotter up to 1 week's worth of trade history\nvCon support for post trade confirmation\nCustom trade report",
-            "attrs": {},
-            "formAttrs": {},
-            "rect": {
-              "x": 660.5,
-              "y": 707.578125,
-              "width": 297.03125,
-              "height": 85
-            },
-            "visible": true,
-            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.execute_repo_electronic_trading > div.salt-provider > div.mcpTheme > div#execute-tile > div.saltFlexLayout > div.saltFlexItem > div.saltFlexLayout > div.saltFlexItem > ul",
-            "local_id": "n3055",
-            "state": {
-              "tabindex": -1,
-              "display": "block",
-              "visibility": "visible"
-            },
-            "style": {
-              "color": "rgb(0, 0, 0)",
-              "backgroundColor": "rgba(0, 0, 0, 0)",
-              "fontSize": "14px",
-              "fontWeight": "600",
-              "display": "block",
-              "visibility": "visible"
-            },
-            "hierarchy": {
-              "depth": 19,
-              "siblingIndex": 0,
-              "isShadow": false
-            },
-            "frameId": "frame-1",
-            "frameChain": "frame-1"
-          }
-        }
-      ],
-      "metadata": {
-        "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[2]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[2]/ul[1]",
-        "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[2]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[2]",
-        "tag": "ul",
-        "text": "Text Parsing & Spreadsheet upload assistant\nMulti row list ticket functionality\nRFQ blotter up to 1 week's worth of trade history\nvCon support for post trade confirmation\nCustom trade report",
-        "attrs": {},
-        "formAttrs": {},
-        "rect": {
-          "x": 660.5,
-          "y": 707.578125,
-          "width": 297.03125,
-          "height": 85
-        },
-        "visible": true,
-        "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.execute_repo_electronic_trading > div.salt-provider > div.mcpTheme > div#execute-tile > div.saltFlexLayout > div.saltFlexItem > div.saltFlexLayout > div.saltFlexItem > ul",
-        "local_id": "n3055",
-        "state": {
-          "tabindex": -1,
-          "display": "block",
-          "visibility": "visible"
-        },
-        "style": {
-          "color": "rgb(0, 0, 0)",
-          "backgroundColor": "rgba(0, 0, 0, 0)",
-          "fontSize": "14px",
-          "fontWeight": "600",
-          "display": "block",
-          "visibility": "visible"
-        },
-        "hierarchy": {
-          "depth": 19,
-          "siblingIndex": 0,
-          "isShadow": false
-        },
-        "frameId": "frame-1",
-        "frameChain": "frame-1"
-      }
-    },
-    {
-      "node_id": "n4703",
-      "frameChain": [
-        "frame-1"
-      ],
-      "hierarchy": [
-        {
-          "node_id": "frame-0",
-          "metadata": {
-            "frameId": "frame-0",
-            "frameName": "",
-            "frameUrl": "https://markets-uat.jpmorgan.com/jpmm/",
-            "frameChain": "",
-            "isFrame": false,
-            "playwrightTarget": {
-              "type": "page",
-              "selector": "https://markets-uat.jpmorgan.com/jpmm/"
-            }
-          }
-        },
-        {
-          "node_id": "frame-1",
-          "metadata": {
-            "type": "iframe",
-            "frameId": "frame-1",
-            "frameName": "mcp-app-view-mcphomepage",
-            "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
-            "frameChain": "frame-1",
-            "isFrame": true,
-            "playwrightTarget": {
-              "type": "frame",
-              "selector": "mcp-app-view-mcphomepage"
-            }
-          }
-        },
-        {
-          "node_id": "n4703",
-          "metadata": {
-            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[10]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[2]/ul[1]",
-            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[10]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[2]",
-            "tag": "ul",
-            "text": "Confidentiality\nPortfolio Profiling\nIndicative Real Time Pricing\nBasket Builder\nBond TRS Analytics",
-            "attrs": {},
-            "formAttrs": {},
-            "rect": {
-              "x": 954.75,
-              "y": 3458.578125,
-              "width": 177.03125,
-              "height": 85
-            },
-            "visible": true,
-            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.beta_one_portfolio_trading > div.salt-provider > div.mcpTheme > div#execute-tile > div.saltFlexLayout > div.saltFlexItem > div.saltFlexLayout > div.saltFlexItem > ul",
-            "local_id": "n4703",
-            "state": {
-              "tabindex": -1,
-              "display": "block",
-              "visibility": "visible"
-            },
-            "style": {
-              "color": "rgb(0, 0, 0)",
-              "backgroundColor": "rgba(0, 0, 0, 0)",
-              "fontSize": "14px",
-              "fontWeight": "600",
-              "display": "block",
-              "visibility": "visible"
-            },
-            "hierarchy": {
-              "depth": 19,
-              "siblingIndex": 0,
-              "isShadow": false
-            },
-            "frameId": "frame-1",
-            "frameChain": "frame-1"
-          }
-        }
-      ],
-      "metadata": {
-        "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[10]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[2]/ul[1]",
-        "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[10]/div[1]/div[1]/div[1]/div[4]/div[2]/div[1]/div[2]",
-        "tag": "ul",
-        "text": "Confidentiality\nPortfolio Profiling\nIndicative Real Time Pricing\nBasket Builder\nBond TRS Analytics",
-        "attrs": {},
-        "formAttrs": {},
-        "rect": {
-          "x": 954.75,
-          "y": 3458.578125,
-          "width": 177.03125,
-          "height": 85
-        },
-        "visible": true,
-        "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.beta_one_portfolio_trading > div.salt-provider > div.mcpTheme > div#execute-tile > div.saltFlexLayout > div.saltFlexItem > div.saltFlexLayout > div.saltFlexItem > ul",
-        "local_id": "n4703",
-        "state": {
-          "tabindex": -1,
-          "display": "block",
-          "visibility": "visible"
-        },
-        "style": {
-          "color": "rgb(0, 0, 0)",
-          "backgroundColor": "rgba(0, 0, 0, 0)",
-          "fontSize": "14px",
-          "fontWeight": "600",
-          "display": "block",
-          "visibility": "visible"
-        },
-        "hierarchy": {
-          "depth": 19,
-          "siblingIndex": 0,
-          "isShadow": false
-        },
-        "frameId": "frame-1",
-        "frameChain": "frame-1"
-      }
-    },
-    {
-      "node_id": "n4754",
-      "frameChain": [
-        "frame-1"
-      ],
-      "hierarchy": [
-        {
-          "node_id": "frame-0",
-          "metadata": {
-            "frameId": "frame-0",
-            "frameName": "",
-            "frameUrl": "https://markets-uat.jpmorgan.com/jpmm/",
-            "frameChain": "",
-            "isFrame": false,
-            "playwrightTarget": {
-              "type": "page",
-              "selector": "https://markets-uat.jpmorgan.com/jpmm/"
-            }
-          }
-        },
-        {
-          "node_id": "frame-1",
-          "metadata": {
-            "type": "iframe",
-            "frameId": "frame-1",
-            "frameName": "mcp-app-view-mcphomepage",
-            "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
-            "frameChain": "frame-1",
-            "isFrame": true,
-            "playwrightTarget": {
-              "type": "frame",
-              "selector": "mcp-app-view-mcphomepage"
-            }
-          }
-        },
-        {
-          "node_id": "n4754",
-          "metadata": {
-            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[12]/div[1]/div[1]",
-            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[12]/div[1]",
-            "tag": "div",
-            "text": "CDS Analyzer Option Pricer\nOption Pricer leverages advanced algorithms to deliver precise pricing, ensuring accuracy and efficiency in options trading.\nACCESS REQUESTED\nP&L\nThe P&L feature offers a de\u2026",
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[2]/div[2]/button[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[2]/div[2]",
+            "tag": "button",
+            "text": "Research",
             "attrs": {
-              "class": "carouselRoot"
+              "data-testid": "research-btn",
+              "id": "-research",
+              "data-dpa-asset-meta-component_id": "l2-markets_feed_unified",
+              "data-dpa-asset-meta-component_version": "1.0",
+              "data-dpa-event.execute.origin_label": "Research",
+              "type": "button",
+              "class": "saltButton saltButton-secondary saltButton-transparent saltButton-neutral"
+            },
+            "formAttrs": {
+              "type": "button"
+            },
+            "rect": {
+              "x": 326.171875,
+              "y": 120,
+              "width": 270.171875,
+              "height": 44
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.saltFlexLayout > div#research-tab > button#-research",
+            "local_id": "n44",
+            "state": {
+              "disabled": false,
+              "tabindex": 0,
+              "display": "inline-flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "600",
+              "display": "inline-flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 16,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "right_of"
+        },
+        {
+          "node_id": "n55",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[4]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[4]",
+            "tag": "div",
+            "text": "Manage Feed",
+            "attrs": {
+              "class": "saltFlexLayout"
             },
             "formAttrs": {},
             "rect": {
-              "x": 660.5,
-              "y": 3955.359375,
-              "width": 564.5,
-              "height": 419.703125
+              "x": 462.34375,
+              "y": 164,
+              "width": 134,
+              "height": 36
             },
             "visible": true,
-            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.cds_analyzer > div.salt-theme > div.carouselRoot",
-            "local_id": "n4754",
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.saltFlexLayout > div.saltFlexLayout",
+            "local_id": "n55",
+            "state": {
+              "tabindex": -1,
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 15,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "right_of"
+        },
+        {
+          "node_id": "n3004",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]",
+            "tag": "div",
+            "text": "",
+            "attrs": {
+              "aria-atomic": "true",
+              "aria-live": "assertive"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 47,
+              "y": 119,
+              "width": 1,
+              "height": 1
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div",
+            "local_id": "n3004",
             "state": {
               "tabindex": -1,
               "display": "block",
@@ -420,61 +399,249 @@ Context: ```{
               "visibility": "visible"
             },
             "hierarchy": {
-              "depth": 13,
+              "depth": 11,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "overlapping_or_nearby"
+        },
+        {
+          "node_id": "n37",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]",
+            "tag": "div",
+            "text": "",
+            "attrs": {},
+            "formAttrs": {},
+            "rect": {
+              "x": 48,
+              "y": 120,
+              "width": 548.34375,
+              "height": 0
+            },
+            "visible": false,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div",
+            "local_id": "n37",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 14,
               "siblingIndex": 0,
               "isShadow": false
             },
             "frameId": "frame-1",
             "frameChain": "frame-1"
-          }
+          },
+          "spatial_relation": "overlapping_or_nearby"
+        },
+        {
+          "node_id": "n7",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]",
+            "tag": "div",
+            "text": "Welcome\u00a0Junek\nDiscover our Full Suite of Products",
+            "attrs": {
+              "class": "mcp_header"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 1265,
+              "height": 103
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_header",
+            "local_id": "n7",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 6,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
+        },
+        {
+          "node_id": "n46",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[4]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]",
+            "tag": "div",
+            "text": "Manage Feed",
+            "attrs": {
+              "class": "saltFlexLayout customizeMenu__wrapper"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 48,
+              "y": 164,
+              "width": 548.34375,
+              "height": 36
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.saltFlexLayout",
+            "local_id": "n46",
+            "state": {
+              "tabindex": -1,
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 14,
+              "siblingIndex": 3,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "overlapping_or_nearby"
+        },
+        {
+          "node_id": "n55",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[4]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[4]",
+            "tag": "div",
+            "text": "Manage Feed",
+            "attrs": {
+              "class": "saltFlexLayout"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 462.34375,
+              "y": 164,
+              "width": 134,
+              "height": 36
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.saltFlexLayout > div.saltFlexLayout",
+            "local_id": "n55",
+            "state": {
+              "tabindex": -1,
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 15,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "right_of"
+        },
+        {
+          "node_id": "n57",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[4]/div[2]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[4]/div[2]",
+            "tag": "div",
+            "text": "Manage Feed",
+            "attrs": {
+              "class": "saltFlexItem customizeMenuButton__wrapper"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 486.34375,
+              "y": 164,
+              "width": 110,
+              "height": 36
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.saltFlexLayout > div.saltFlexLayout > div.saltFlexItem",
+            "local_id": "n57",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 16,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "right_of"
         }
       ],
-      "metadata": {
-        "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[12]/div[1]/div[1]",
-        "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[12]/div[1]",
-        "tag": "div",
-        "text": "CDS Analyzer Option Pricer\nOption Pricer leverages advanced algorithms to deliver precise pricing, ensuring accuracy and efficiency in options trading.\nACCESS REQUESTED\nP&L\nThe P&L feature offers a de\u2026",
-        "attrs": {
-          "class": "carouselRoot"
-        },
-        "formAttrs": {},
-        "rect": {
-          "x": 660.5,
-          "y": 3955.359375,
-          "width": 564.5,
-          "height": 419.703125
-        },
-        "visible": true,
-        "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.cds_analyzer > div.salt-theme > div.carouselRoot",
-        "local_id": "n4754",
-        "state": {
-          "tabindex": -1,
-          "display": "block",
-          "visibility": "visible"
-        },
-        "style": {
-          "color": "rgb(22, 22, 22)",
-          "backgroundColor": "rgba(0, 0, 0, 0)",
-          "fontSize": "12px",
-          "fontWeight": "400",
-          "display": "block",
-          "visibility": "visible"
-        },
-        "hierarchy": {
-          "depth": 13,
-          "siblingIndex": 0,
-          "isShadow": false
-        },
-        "frameId": "frame-1",
-        "frameChain": "frame-1"
-      }
-    },
-    {
-      "node_id": "n2895",
-      "frameChain": [
+      "frame_chain": [
         "frame-1"
       ],
-      "hierarchy": [
+      "frame_details": [
+        {
+          "type": "iframe",
+          "frameId": "frame-1",
+          "frameName": "mcp-app-view-mcphomepage",
+          "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+          "frameChain": "frame-1",
+          "isFrame": true,
+          "playwrightTarget": {
+            "type": "frame",
+            "selector": "mcp-app-view-mcphomepage"
+          }
+        }
+      ]
+    },
+    {
+      "node_chain": [
         {
           "node_id": "frame-0",
           "metadata": {
@@ -505,25 +672,421 @@ Context: ```{
           }
         },
         {
-          "node_id": "n2895",
+          "node_id": "n3027",
           "metadata": {
-            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[2]/div[1]/div[1]/div[19]/div[1]/div[3]",
-            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[2]/div[1]/div[1]/div[19]/div[1]",
-            "tag": "div",
-            "text": "Equity Strategy: Earnings Season TrackerMislav Matejka, CFA,\u00a0Prabhav Bhadani, CFA\u00a0+\u00a012 years ago",
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/span[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]",
+            "tag": "span",
+            "text": "Sales & Trading",
             "attrs": {
-              "class": "articleFeedFooter"
+              "class": "articlePill salesAndTradingDisplayPill"
             },
             "formAttrs": {},
             "rect": {
-              "x": 0,
-              "y": 0,
-              "width": 0,
-              "height": 0
+              "x": 663.5,
+              "y": 295,
+              "width": 86.96875,
+              "height": 16
             },
-            "visible": false,
-            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.article-stack-content > div > div.marketsInsightsResearch > div.__articleStackRoot__100om > div#GPS-994573584-0 > div.commentaryContent > div.articleFeedFooter",
-            "local_id": "n2895",
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.spotlight_others > div.salt-provider > div.mcpTheme > div#l2-spotlight_others-others > div.spotlight > div.singleArticleContainer > div.cardDefaultHeight > div > div.dateAndAnalystRoot > div.articlePillRoot > span.articlePill",
+            "local_id": "n3027",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(25, 111, 77)",
+              "backgroundColor": "rgb(242, 245, 250)",
+              "fontSize": "11px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 21,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          }
+        }
+      ],
+      "siblings": [
+        {
+          "node_id": "n3066",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[2]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[2]",
+            "tag": "div",
+            "text": "",
+            "attrs": {
+              "aria-atomic": "true",
+              "aria-live": "assertive"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 659.5,
+              "y": 366,
+              "width": 1,
+              "height": 1
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.execute_repo_electronic_trading > div",
+            "local_id": "n3066",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 12,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
+        },
+        {
+          "node_id": "n3763",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[5]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[5]",
+            "tag": "div",
+            "text": "",
+            "attrs": {
+              "aria-atomic": "true",
+              "aria-live": "assertive"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 659.5,
+              "y": 1243.578125,
+              "width": 1,
+              "height": 1
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.economiccalendar > div",
+            "local_id": "n3763",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 12,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
+        },
+        {
+          "node_id": "n3938",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[6]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[6]",
+            "tag": "div",
+            "text": "",
+            "attrs": {
+              "aria-atomic": "true",
+              "aria-live": "assertive"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 659.5,
+              "y": 1858.578125,
+              "width": 1,
+              "height": 1
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.forecasts > div",
+            "local_id": "n3938",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 12,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
+        },
+        {
+          "node_id": "n4576",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[7]/div[1]/div[1]/div[1]/div[2]/div[1]/div[3]/div[2]/div[1]/div[2]/svg[1]/g[1]/text[289]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[7]/div[1]/div[1]/div[1]/div[2]/div[1]/div[3]/div[2]/div[1]/div[2]/svg[1]/g[1]",
+            "tag": "text",
+            "text": "00",
+            "attrs": {
+              "class": "mcpTheme__font--quantary mcpTheme__color--primary-text mcpTheme__align--text-middle"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 751.0416870117188,
+              "y": 2671.578125,
+              "width": 13.7177734375,
+              "height": 14
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.fxheatmap > div.salt-provider > div.mcpTheme > div#heatmap > div#heatmap > div.container > div.component > div.component > div.mcp-flex__row > div.heatmapSvg > svg.[object > g.[object > text.[object",
+            "local_id": "n4576",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "10px",
+              "fontWeight": "600",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 23,
+              "siblingIndex": 288,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
+        },
+        {
+          "node_id": "n3786",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[6]/div[1]/div[1]/div[1]/div[2]/div[3]/div[1]/div[1]/div[2]/div[1]/span[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[6]/div[1]/div[1]/div[1]/div[2]/div[3]/div[1]/div[1]/div[2]/div[1]",
+            "tag": "span",
+            "text": "Rates",
+            "attrs": {
+              "data-text": "Rates",
+              "class": "saltTab-text"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 752.03125,
+              "y": 1966.578125,
+              "width": 32.140625,
+              "height": 36
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.forecasts > div.salt-provider > div.mcpTheme > div.mcpTheme > div.__researchForecast__x36dw > div#salt-2-tabs > div#salt-2 > div.saltTabstrip-inner > div#salt-2-1 > div.saltTab-main > span.saltTab-text",
+            "local_id": "n3786",
+            "state": {
+              "tabindex": -1,
+              "display": "inline-block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "inline-block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 21,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
+        },
+        {
+          "node_id": "n3028",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]",
+            "tag": "div",
+            "text": "20 Nov, 2025",
+            "attrs": {
+              "data-testid": "article-date",
+              "class": "articleFooterText"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 758.46875,
+              "y": 295,
+              "width": 66.703125,
+              "height": 16
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.spotlight_others > div.salt-provider > div.mcpTheme > div#l2-spotlight_others-others > div.spotlight > div.singleArticleContainer > div.cardDefaultHeight > div > div.dateAndAnalystRoot > div.articleFooterText",
+            "local_id": "n3028",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(97, 101, 110)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "11px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 20,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "right_of"
+        },
+        {
+          "node_id": "n3023",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]",
+            "tag": "div",
+            "text": "JPM | NAMR Equities Conference Anna Cross, Group Finance Director moderated by Kian Abouhossein, Head of European Banks Equity Research, J.P. Morgan A fireside chat really focused on the progress whic\u2026",
+            "attrs": {
+              "id": "article-synopsis-undefined-chorus",
+              "data-testid": "article-synopsis",
+              "class": "articleSynopsisRoot saltAccordionHeader-content"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 663.5,
+              "y": 241,
+              "width": 457.5,
+              "height": 44
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.spotlight_others > div.salt-provider > div.mcpTheme > div#l2-spotlight_others-others > div.spotlight > div.singleArticleContainer > div.cardDefaultHeight > div > div#article-synopsis-undefined-chorus",
+            "local_id": "n3023",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 19,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
+        },
+        {
+          "node_id": "n3024",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]",
+            "tag": "div",
+            "text": "JPM | NAMR Equities Conference Anna Cross, Group Finance Director moderated by Kian Abouhossein, Head of European Banks Equity Research, J.P. Morgan A fireside chat really focused on the progress whic\u2026",
+            "attrs": {
+              "data-testid": "text-content",
+              "class": "synopsisMargin synopsisText synopsisLineLimiter"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 663.5,
+              "y": 247,
+              "width": 457.5,
+              "height": 32
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.spotlight_others > div.salt-provider > div.mcpTheme > div#l2-spotlight_others-others > div.spotlight > div.singleArticleContainer > div.cardDefaultHeight > div > div#article-synopsis-undefined-chorus > div.synopsisMargin",
+            "local_id": "n3024",
+            "state": {
+              "tabindex": -1,
+              "display": "flow-root",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "flow-root",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 20,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
+        },
+        {
+          "node_id": "n73",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[1]/div[1]/div[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[1]/div[1]",
+            "tag": "div",
+            "text": "US TMT: Weekly - Morning Voice",
+            "attrs": {
+              "class": "saltFlexLayout articleTitleRoot"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 60,
+              "y": 217,
+              "width": 509.34375,
+              "height": 40
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.article-stack-content > div > div.marketsInsightsST > div#sales-trading-wrapper > a#GPS-995084419-0 > div.commentaryContent > div.saltFlexLayout",
+            "local_id": "n73",
             "state": {
               "tabindex": -1,
               "display": "flex",
@@ -539,7 +1102,233 @@ Context: ```{
             },
             "hierarchy": {
               "depth": 20,
-              "siblingIndex": 2,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
+        },
+        {
+          "node_id": "n96",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]",
+            "tag": "a",
+            "text": "conviction call US Spec Sales - TMT - Ideas\nConviction Call for spec sales cc Conviction Call for spec sales Conviction Call for spec sales Conviction Call for spec sales Conviction Call for spec sale\u2026",
+            "attrs": {
+              "id": "GPS-995084418-0",
+              "data-testid": "commentary-card",
+              "data-dpa-noautocapture": "true",
+              "class": "commentaryCardRoot articleCommentaryCard newContentDisplay"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 48,
+              "y": 338,
+              "width": 533.34375,
+              "height": 137
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.article-stack-content > div > div.marketsInsightsST > div#sales-trading-wrapper > a#GPS-995084418-0",
+            "local_id": "n96",
+            "state": {
+              "tabindex": 0,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgb(236, 248, 250)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 18,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
+        },
+        {
+          "node_id": "n97",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[2]/div[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[2]",
+            "tag": "div",
+            "text": "conviction call US Spec Sales - TMT - Ideas\nConviction Call for spec sales cc Conviction Call for spec sales Conviction Call for spec sales Conviction Call for spec sales Conviction Call for spec sale\u2026",
+            "attrs": {
+              "class": "commentaryContent feedCards"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 48,
+              "y": 338,
+              "width": 533.34375,
+              "height": 136
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.article-stack-content > div > div.marketsInsightsST > div#sales-trading-wrapper > a#GPS-995084418-0 > div.commentaryContent",
+            "local_id": "n97",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 19,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
+        },
+        {
+          "node_id": "n3031",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]",
+            "tag": "span",
+            "text": "Execute Repo Electronic Trading\nJ.P Morgan\u2019s Pricing & Execution Platform now offers electronic Repo trading.\nACCESS REQUESTED\nKey Features\nText Parsing & Spreadsheet upload assistant\nMulti row list t\u2026",
+            "attrs": {
+              "class": "execute_repo_electronic_trading l2 mcp-landing-flex-column-fill mcp-landing-widget mcp-landing-theme--light"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 644.5,
+              "y": 351,
+              "width": 596.5,
+              "height": 457.578125
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.execute_repo_electronic_trading",
+            "local_id": "n3031",
+            "state": {
+              "tabindex": -1,
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 11,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
+        }
+      ],
+      "frame_chain": [
+        "frame-1"
+      ],
+      "frame_details": [
+        {
+          "type": "iframe",
+          "frameId": "frame-1",
+          "frameName": "mcp-app-view-mcphomepage",
+          "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+          "frameChain": "frame-1",
+          "isFrame": true,
+          "playwrightTarget": {
+            "type": "frame",
+            "selector": "mcp-app-view-mcphomepage"
+          }
+        }
+      ]
+    },
+    {
+      "node_chain": [
+        {
+          "node_id": "frame-0",
+          "metadata": {
+            "frameId": "frame-0",
+            "frameName": "",
+            "frameUrl": "https://markets-uat.jpmorgan.com/jpmm/",
+            "frameChain": "",
+            "isFrame": false,
+            "playwrightTarget": {
+              "type": "page",
+              "selector": "https://markets-uat.jpmorgan.com/jpmm/"
+            }
+          }
+        },
+        {
+          "node_id": "frame-1",
+          "metadata": {
+            "type": "iframe",
+            "frameId": "frame-1",
+            "frameName": "mcp-app-view-mcphomepage",
+            "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+            "frameChain": "frame-1",
+            "isFrame": true,
+            "playwrightTarget": {
+              "type": "frame",
+              "selector": "mcp-app-view-mcphomepage"
+            }
+          }
+        },
+        {
+          "node_id": "n3026",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]",
+            "tag": "div",
+            "text": "Sales & Trading",
+            "attrs": {
+              "data-testid": "pill-wrapper",
+              "class": "articlePillRoot"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 663.5,
+              "y": 295,
+              "width": 94.96875,
+              "height": 16
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.spotlight_others > div.salt-provider > div.mcpTheme > div#l2-spotlight_others-others > div.spotlight > div.singleArticleContainer > div.cardDefaultHeight > div > div.dateAndAnalystRoot > div.articlePillRoot",
+            "local_id": "n3026",
+            "state": {
+              "tabindex": -1,
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 20,
+              "siblingIndex": 0,
               "isShadow": false
             },
             "frameId": "frame-1",
@@ -547,45 +1336,1678 @@ Context: ```{
           }
         }
       ],
-      "metadata": {
-        "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[2]/div[1]/div[1]/div[19]/div[1]/div[3]",
-        "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[2]/div[1]/div[1]/div[19]/div[1]",
-        "tag": "div",
-        "text": "Equity Strategy: Earnings Season TrackerMislav Matejka, CFA,\u00a0Prabhav Bhadani, CFA\u00a0+\u00a012 years ago",
-        "attrs": {
-          "class": "articleFeedFooter"
+      "siblings": [
+        {
+          "node_id": "n3066",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[2]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[2]",
+            "tag": "div",
+            "text": "",
+            "attrs": {
+              "aria-atomic": "true",
+              "aria-live": "assertive"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 659.5,
+              "y": 366,
+              "width": 1,
+              "height": 1
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.execute_repo_electronic_trading > div",
+            "local_id": "n3066",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 12,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
         },
-        "formAttrs": {},
-        "rect": {
-          "x": 0,
-          "y": 0,
-          "width": 0,
-          "height": 0
+        {
+          "node_id": "n3763",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[5]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[5]",
+            "tag": "div",
+            "text": "",
+            "attrs": {
+              "aria-atomic": "true",
+              "aria-live": "assertive"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 659.5,
+              "y": 1243.578125,
+              "width": 1,
+              "height": 1
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.economiccalendar > div",
+            "local_id": "n3763",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 12,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
         },
-        "visible": false,
-        "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.article-stack-content > div > div.marketsInsightsResearch > div.__articleStackRoot__100om > div#GPS-994573584-0 > div.commentaryContent > div.articleFeedFooter",
-        "local_id": "n2895",
-        "state": {
-          "tabindex": -1,
-          "display": "flex",
-          "visibility": "visible"
+        {
+          "node_id": "n3938",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[6]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[6]",
+            "tag": "div",
+            "text": "",
+            "attrs": {
+              "aria-atomic": "true",
+              "aria-live": "assertive"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 659.5,
+              "y": 1858.578125,
+              "width": 1,
+              "height": 1
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.forecasts > div",
+            "local_id": "n3938",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 12,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
         },
-        "style": {
-          "color": "rgb(0, 0, 0)",
-          "backgroundColor": "rgba(0, 0, 0, 0)",
-          "fontSize": "14px",
-          "fontWeight": "600",
-          "display": "flex",
-          "visibility": "visible"
+        {
+          "node_id": "n3028",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[3]",
+            "tag": "div",
+            "text": "20 Nov, 2025",
+            "attrs": {
+              "data-testid": "article-date",
+              "class": "articleFooterText"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 758.46875,
+              "y": 295,
+              "width": 66.703125,
+              "height": 16
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.spotlight_others > div.salt-provider > div.mcpTheme > div#l2-spotlight_others-others > div.spotlight > div.singleArticleContainer > div.cardDefaultHeight > div > div.dateAndAnalystRoot > div.articleFooterText",
+            "local_id": "n3028",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(97, 101, 110)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "11px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 20,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "overlapping_or_nearby"
         },
-        "hierarchy": {
-          "depth": 20,
-          "siblingIndex": 2,
-          "isShadow": false
+        {
+          "node_id": "n4577",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[7]/div[1]/div[1]/div[1]/div[2]/div[1]/div[3]/div[2]/div[1]/div[2]/svg[1]/g[1]/text[290]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[7]/div[1]/div[1]/div[1]/div[2]/div[1]/div[3]/div[2]/div[1]/div[2]/svg[1]/g[1]",
+            "tag": "text",
+            "text": "|",
+            "attrs": {
+              "class": "mcpTheme__font--quantary mcpTheme__color--primary-border mcpTheme__align--text-middle"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 772.0416870117188,
+              "y": 2671.578125,
+              "width": 5.5,
+              "height": 14
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.fxheatmap > div.salt-provider > div.mcpTheme > div#heatmap > div#heatmap > div.container > div.component > div.component > div.mcp-flex__row > div.heatmapSvg > svg.[object > g.[object > text.[object",
+            "local_id": "n4577",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "10px",
+              "fontWeight": "600",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 23,
+              "siblingIndex": 289,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
         },
-        "frameId": "frame-1",
-        "frameChain": "frame-1"
-      }
+        {
+          "node_id": "n4024",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[7]/div[1]/div[1]/div[1]/div[2]/div[1]/div[3]/div[2]/div[1]/div[2]/svg[1]/g[1]/rect[13]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[7]/div[1]/div[1]/div[1]/div[2]/div[1]/div[3]/div[2]/div[1]/div[2]/svg[1]/g[1]",
+            "tag": "rect",
+            "text": "",
+            "attrs": {},
+            "formAttrs": {},
+            "rect": {
+              "x": 774.5833129882812,
+              "y": 2808.578125,
+              "width": 37.0833740234375,
+              "height": 20
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.fxheatmap > div.salt-provider > div.mcpTheme > div#heatmap > div#heatmap > div.container > div.component > div.component > div.mcp-flex__row > div.heatmapSvg > svg.[object > g.[object > rect.[object",
+            "local_id": "n4024",
+            "state": {
+              "tabindex": -1,
+              "display": "inline",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "inline",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 23,
+              "siblingIndex": 12,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
+        },
+        {
+          "node_id": "n3023",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]",
+            "tag": "div",
+            "text": "JPM | NAMR Equities Conference Anna Cross, Group Finance Director moderated by Kian Abouhossein, Head of European Banks Equity Research, J.P. Morgan A fireside chat really focused on the progress whic\u2026",
+            "attrs": {
+              "id": "article-synopsis-undefined-chorus",
+              "data-testid": "article-synopsis",
+              "class": "articleSynopsisRoot saltAccordionHeader-content"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 663.5,
+              "y": 241,
+              "width": 457.5,
+              "height": 44
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.spotlight_others > div.salt-provider > div.mcpTheme > div#l2-spotlight_others-others > div.spotlight > div.singleArticleContainer > div.cardDefaultHeight > div > div#article-synopsis-undefined-chorus",
+            "local_id": "n3023",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 19,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
+        },
+        {
+          "node_id": "n3024",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]",
+            "tag": "div",
+            "text": "JPM | NAMR Equities Conference Anna Cross, Group Finance Director moderated by Kian Abouhossein, Head of European Banks Equity Research, J.P. Morgan A fireside chat really focused on the progress whic\u2026",
+            "attrs": {
+              "data-testid": "text-content",
+              "class": "synopsisMargin synopsisText synopsisLineLimiter"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 663.5,
+              "y": 247,
+              "width": 457.5,
+              "height": 32
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.spotlight_others > div.salt-provider > div.mcpTheme > div#l2-spotlight_others-others > div.spotlight > div.singleArticleContainer > div.cardDefaultHeight > div > div#article-synopsis-undefined-chorus > div.synopsisMargin",
+            "local_id": "n3024",
+            "state": {
+              "tabindex": -1,
+              "display": "flow-root",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "flow-root",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 20,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
+        },
+        {
+          "node_id": "n73",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[1]/div[1]/div[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[1]/div[1]",
+            "tag": "div",
+            "text": "US TMT: Weekly - Morning Voice",
+            "attrs": {
+              "class": "saltFlexLayout articleTitleRoot"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 60,
+              "y": 217,
+              "width": 509.34375,
+              "height": 40
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.article-stack-content > div > div.marketsInsightsST > div#sales-trading-wrapper > a#GPS-995084419-0 > div.commentaryContent > div.saltFlexLayout",
+            "local_id": "n73",
+            "state": {
+              "tabindex": -1,
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 20,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
+        },
+        {
+          "node_id": "n96",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]",
+            "tag": "a",
+            "text": "conviction call US Spec Sales - TMT - Ideas\nConviction Call for spec sales cc Conviction Call for spec sales Conviction Call for spec sales Conviction Call for spec sales Conviction Call for spec sale\u2026",
+            "attrs": {
+              "id": "GPS-995084418-0",
+              "data-testid": "commentary-card",
+              "data-dpa-noautocapture": "true",
+              "class": "commentaryCardRoot articleCommentaryCard newContentDisplay"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 48,
+              "y": 338,
+              "width": 533.34375,
+              "height": 137
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.article-stack-content > div > div.marketsInsightsST > div#sales-trading-wrapper > a#GPS-995084418-0",
+            "local_id": "n96",
+            "state": {
+              "tabindex": 0,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgb(236, 248, 250)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 18,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
+        },
+        {
+          "node_id": "n97",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[2]/div[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[2]",
+            "tag": "div",
+            "text": "conviction call US Spec Sales - TMT - Ideas\nConviction Call for spec sales cc Conviction Call for spec sales Conviction Call for spec sales Conviction Call for spec sales Conviction Call for spec sale\u2026",
+            "attrs": {
+              "class": "commentaryContent feedCards"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 48,
+              "y": 338,
+              "width": 533.34375,
+              "height": 136
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.article-stack-content > div > div.marketsInsightsST > div#sales-trading-wrapper > a#GPS-995084418-0 > div.commentaryContent",
+            "local_id": "n97",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 19,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
+        },
+        {
+          "node_id": "n3031",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]",
+            "tag": "span",
+            "text": "Execute Repo Electronic Trading\nJ.P Morgan\u2019s Pricing & Execution Platform now offers electronic Repo trading.\nACCESS REQUESTED\nKey Features\nText Parsing & Spreadsheet upload assistant\nMulti row list t\u2026",
+            "attrs": {
+              "class": "execute_repo_electronic_trading l2 mcp-landing-flex-column-fill mcp-landing-widget mcp-landing-theme--light"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 644.5,
+              "y": 351,
+              "width": 596.5,
+              "height": 457.578125
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.execute_repo_electronic_trading",
+            "local_id": "n3031",
+            "state": {
+              "tabindex": -1,
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 11,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
+        }
+      ],
+      "frame_chain": [
+        "frame-1"
+      ],
+      "frame_details": [
+        {
+          "type": "iframe",
+          "frameId": "frame-1",
+          "frameName": "mcp-app-view-mcphomepage",
+          "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+          "frameChain": "frame-1",
+          "isFrame": true,
+          "playwrightTarget": {
+            "type": "frame",
+            "selector": "mcp-app-view-mcphomepage"
+          }
+        }
+      ]
+    },
+    {
+      "node_chain": [
+        {
+          "node_id": "frame-0",
+          "metadata": {
+            "frameId": "frame-0",
+            "frameName": "",
+            "frameUrl": "https://markets-uat.jpmorgan.com/jpmm/",
+            "frameChain": "",
+            "isFrame": false,
+            "playwrightTarget": {
+              "type": "page",
+              "selector": "https://markets-uat.jpmorgan.com/jpmm/"
+            }
+          }
+        },
+        {
+          "node_id": "frame-1",
+          "metadata": {
+            "type": "iframe",
+            "frameId": "frame-1",
+            "frameName": "mcp-app-view-mcphomepage",
+            "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+            "frameChain": "frame-1",
+            "isFrame": true,
+            "playwrightTarget": {
+              "type": "frame",
+              "selector": "mcp-app-view-mcphomepage"
+            }
+          }
+        },
+        {
+          "node_id": "n4730",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[11]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[11]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+            "tag": "div",
+            "text": "J.P Morgan\u2019s Pricing & Execution Platform now offers MBS Spec Pool BWIC Management and electronic Trading.",
+            "attrs": {
+              "data-testid": "description-test-id",
+              "class": "saltFlexLayout mcp-padding__md--bottom "
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 660.5,
+              "y": 3694.046875,
+              "width": 564.484375,
+              "height": 40
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.execute_spg > div.salt-theme > div.carouselRoot > div#grid-layout-carousel > div#deck-layout-carousel > div.saltDeckLayout-animate > div#:r3: > div#execute_spg-execute-tile-execute-specified-pool-trading-slide-1 > div.salt-provider > div.mcpTheme > div#execute-tile > div.saltFlexLayout",
+            "local_id": "n4730",
+            "state": {
+              "tabindex": -1,
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 22,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          }
+        }
+      ],
+      "siblings": [
+        {
+          "node_id": "n3066",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[2]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[2]",
+            "tag": "div",
+            "text": "",
+            "attrs": {
+              "aria-atomic": "true",
+              "aria-live": "assertive"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 659.5,
+              "y": 366,
+              "width": 1,
+              "height": 1
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.execute_repo_electronic_trading > div",
+            "local_id": "n3066",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 12,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
+        },
+        {
+          "node_id": "n3763",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[5]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[5]",
+            "tag": "div",
+            "text": "",
+            "attrs": {
+              "aria-atomic": "true",
+              "aria-live": "assertive"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 659.5,
+              "y": 1243.578125,
+              "width": 1,
+              "height": 1
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.economiccalendar > div",
+            "local_id": "n3763",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 12,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
+        },
+        {
+          "node_id": "n3938",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[6]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[6]",
+            "tag": "div",
+            "text": "",
+            "attrs": {
+              "aria-atomic": "true",
+              "aria-live": "assertive"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 659.5,
+              "y": 1858.578125,
+              "width": 1,
+              "height": 1
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.forecasts > div",
+            "local_id": "n3938",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 12,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
+        },
+        {
+          "node_id": "n4790",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[12]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[12]/div[1]/div[1]/div[1]/div[1]/div[1]",
+            "tag": "div",
+            "text": "CDS Analyzer Analytics\nThis tool delivers in-depth insights into market trends and trading performance. By integrating data from DataQuery, it provides comprehensive analytics to enhance your trading \u2026",
+            "attrs": {
+              "class": "saltDeckItem saltDeckItem-slide-next",
+              "role": "group",
+              "id": ":r5:"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 1224.984375,
+              "y": 3955.359375,
+              "width": 564.484375,
+              "height": 383.703125
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.cds_analyzer > div.salt-theme > div.carouselRoot > div#grid-layout-carousel > div#deck-layout-carousel > div.saltDeckLayout-animate > div#:r5:",
+            "local_id": "n4790",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 17,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
+        },
+        {
+          "node_id": "n4791",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[12]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[12]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]",
+            "tag": "div",
+            "text": "CDS Analyzer Analytics\nThis tool delivers in-depth insights into market trends and trading performance. By integrating data from DataQuery, it provides comprehensive analytics to enhance your trading \u2026",
+            "attrs": {
+              "data-dpa-asset-meta-component_id": "l2-cds_analyzer",
+              "data-dpa-asset-meta-component_version": "1.0",
+              "id": "cds_analyzer-carousel-tile-cdsanalyzeranalytics",
+              "data-testid": "carousel-tile-1",
+              "class": "cds_analyzer-carousel-tile-cdsanalyzeranalytics"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 1224.984375,
+              "y": 3955.359375,
+              "width": 564.484375,
+              "height": 383.703125
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.cds_analyzer > div.salt-theme > div.carouselRoot > div#grid-layout-carousel > div#deck-layout-carousel > div.saltDeckLayout-animate > div#:r5: > div#cds_analyzer-carousel-tile-cdsanalyzeranalytics",
+            "local_id": "n4791",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 18,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
+        },
+        {
+          "node_id": "n4793",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[12]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[12]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]",
+            "tag": "div",
+            "text": "CDS Analyzer Analytics\nThis tool delivers in-depth insights into market trends and trading performance. By integrating data from DataQuery, it provides comprehensive analytics to enhance your trading \u2026",
+            "attrs": {
+              "class": "mcpTheme mcpTheme__font light mcpTheme__widget--container-column   "
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 1224.984375,
+              "y": 3955.359375,
+              "width": 564.484375,
+              "height": 383.703125
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.cds_analyzer > div.salt-theme > div.carouselRoot > div#grid-layout-carousel > div#deck-layout-carousel > div.saltDeckLayout-animate > div#:r5: > div#cds_analyzer-carousel-tile-cdsanalyzeranalytics > div.salt-provider > div.mcpTheme",
+            "local_id": "n4793",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 20,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
+        },
+        {
+          "node_id": "n614",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[22]/div[1]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[22]/div[1]",
+            "tag": "div",
+            "text": "Compilation and resource orchestration sessions unpacked how software layers unlock effective performance from imperfect hardware. Advanced transpilation pipelines now integrate noise-aware gate routi\u2026",
+            "attrs": {
+              "data-testid": "small-synopsis",
+              "id": "article-synopsis-eidos",
+              "class": "articleSynopsisRoot"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 60,
+              "y": 3654,
+              "width": 509.34375,
+              "height": 32
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.article-stack-content > div > div.marketsInsightsST > div#sales-trading-wrapper > a#GPS-995083642-0 > div.commentaryContent > div#article-synopsis-eidos",
+            "local_id": "n614",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 20,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
+        },
+        {
+          "node_id": "n615",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[22]/div[1]/div[2]/div[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[22]/div[1]/div[2]",
+            "tag": "div",
+            "text": "Compilation and resource orchestration sessions unpacked how software layers unlock effective performance from imperfect hardware. Advanced transpilation pipelines now integrate noise-aware gate routi\u2026",
+            "attrs": {
+              "class": "saltText saltText-primary synopsisText synopsisMargin synopsisLineLimiter textCursor breakWord"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 60,
+              "y": 3654,
+              "width": 509.34375,
+              "height": 32
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.article-stack-content > div > div.marketsInsightsST > div#sales-trading-wrapper > a#GPS-995083642-0 > div.commentaryContent > div#article-synopsis-eidos > div.saltText",
+            "local_id": "n615",
+            "state": {
+              "tabindex": -1,
+              "display": "flow-root",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "flow-root",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 21,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
+        },
+        {
+          "node_id": "n4727",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[11]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[11]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+            "tag": "div",
+            "text": "Execute MBS Specified Pool Trading",
+            "attrs": {
+              "data-testid": "title-wrapper",
+              "class": "root heading"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 660.5,
+              "y": 3643.046875,
+              "width": 564.484375,
+              "height": 39
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.execute_spg > div.salt-theme > div.carouselRoot > div#grid-layout-carousel > div#deck-layout-carousel > div.saltDeckLayout-animate > div#:r3: > div#execute_spg-execute-tile-execute-specified-pool-trading-slide-1 > div.salt-provider > div.mcpTheme > div#execute-tile > div.salt-provider > div.root",
+            "local_id": "n4727",
+            "state": {
+              "tabindex": -1,
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "600",
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 23,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
+        },
+        {
+          "node_id": "n4732",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[11]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[11]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+            "tag": "div",
+            "text": "ACCESS REQUESTED",
+            "attrs": {
+              "class": "saltFlexLayout mcpCta mcp-padding__md--bottom executeCTAS"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 660.5,
+              "y": 3734.046875,
+              "width": 564.484375,
+              "height": 40
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.execute_spg > div.salt-theme > div.carouselRoot > div#grid-layout-carousel > div#deck-layout-carousel > div.saltDeckLayout-animate > div#:r3: > div#execute_spg-execute-tile-execute-specified-pool-trading-slide-1 > div.salt-provider > div.mcpTheme > div#execute-tile > div.saltFlexLayout",
+            "local_id": "n4732",
+            "state": {
+              "tabindex": -1,
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 22,
+              "siblingIndex": 2,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "overlapping_or_nearby"
+        },
+        {
+          "node_id": "n4733",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[11]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/button[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[11]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]",
+            "tag": "button",
+            "text": "ACCESS REQUESTED",
+            "attrs": {
+              "id": "-req.acs",
+              "data-dpa-asset-meta-component_id": "l2-execute_spg",
+              "data-dpa-asset-meta-component_version": "1.0",
+              "data-dpa-event.execute.origin_label": "Access Requested",
+              "type": "button",
+              "class": "saltButton saltButton-primary saltButton-disabled saltButton-solid saltButton-neutral mcp-cta nonEntitled "
+            },
+            "formAttrs": {
+              "type": "button"
+            },
+            "rect": {
+              "x": 660.5,
+              "y": 3734.046875,
+              "width": 156.046875,
+              "height": 28
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.execute_spg > div.salt-theme > div.carouselRoot > div#grid-layout-carousel > div#deck-layout-carousel > div.saltDeckLayout-animate > div#:r3: > div#execute_spg-execute-tile-execute-specified-pool-trading-slide-1 > div.salt-provider > div.mcpTheme > div#execute-tile > div.saltFlexLayout > button#-req.acs",
+            "local_id": "n4733",
+            "state": {
+              "disabled": true,
+              "tabindex": 0,
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(255, 255, 255)",
+              "backgroundColor": "rgba(27, 127, 158, 0.4)",
+              "fontSize": "12px",
+              "fontWeight": "600",
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 23,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "overlapping_or_nearby"
+        },
+        {
+          "node_id": "n4734",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[11]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/button[1]/svg[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[11]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/button[1]",
+            "tag": "svg",
+            "text": "progress complete",
+            "attrs": {
+              "role": "img",
+              "data-testid": "ProgressCompleteIcon",
+              "aria-label": "progress complete",
+              "class": "saltIcon"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 796.546875,
+              "y": 3742.046875,
+              "width": 12,
+              "height": 12
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.execute_spg > div.salt-theme > div.carouselRoot > div#grid-layout-carousel > div#deck-layout-carousel > div.saltDeckLayout-animate > div#:r3: > div#execute_spg-execute-tile-execute-specified-pool-trading-slide-1 > div.salt-provider > div.mcpTheme > div#execute-tile > div.saltFlexLayout > button#-req.acs > svg.[object",
+            "local_id": "n4734",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(255, 255, 255)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "600",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 24,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "below"
+        }
+      ],
+      "frame_chain": [
+        "frame-1"
+      ],
+      "frame_details": [
+        {
+          "type": "iframe",
+          "frameId": "frame-1",
+          "frameName": "mcp-app-view-mcphomepage",
+          "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+          "frameChain": "frame-1",
+          "isFrame": true,
+          "playwrightTarget": {
+            "type": "frame",
+            "selector": "mcp-app-view-mcphomepage"
+          }
+        }
+      ]
+    },
+    {
+      "node_chain": [
+        {
+          "node_id": "frame-0",
+          "metadata": {
+            "frameId": "frame-0",
+            "frameName": "",
+            "frameUrl": "https://markets-uat.jpmorgan.com/jpmm/",
+            "frameChain": "",
+            "isFrame": false,
+            "playwrightTarget": {
+              "type": "page",
+              "selector": "https://markets-uat.jpmorgan.com/jpmm/"
+            }
+          }
+        },
+        {
+          "node_id": "frame-1",
+          "metadata": {
+            "type": "iframe",
+            "frameId": "frame-1",
+            "frameName": "mcp-app-view-mcphomepage",
+            "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+            "frameChain": "frame-1",
+            "isFrame": true,
+            "playwrightTarget": {
+              "type": "frame",
+              "selector": "mcp-app-view-mcphomepage"
+            }
+          }
+        },
+        {
+          "node_id": "n70",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]",
+            "tag": "div",
+            "text": "US TMT: Weekly - Morning Voice\nMorning Voice Article cc Morning Voice Article Morning Voice Article Morning Voice Article Morning Voice Article Morning Voice Article Morning Voice Article Morning Voic\u2026",
+            "attrs": {
+              "data-article-stack": "article-stack-display-l2",
+              "id": "sales-trading-wrapper",
+              "class": "__articleStackRoot__100om mcp-markets-feed--height ..marketsInsightsST"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 48,
+              "y": 200,
+              "width": 533.34375,
+              "height": 16709
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.article-stack-content > div > div.marketsInsightsST > div#sales-trading-wrapper",
+            "local_id": "n70",
+            "state": {
+              "tabindex": -1,
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 17,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          }
+        }
+      ],
+      "siblings": [
+        {
+          "node_id": "n3004",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]",
+            "tag": "div",
+            "text": "",
+            "attrs": {
+              "aria-atomic": "true",
+              "aria-live": "assertive"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 47,
+              "y": 119,
+              "width": 1,
+              "height": 1
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div",
+            "local_id": "n3004",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 11,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
+        },
+        {
+          "node_id": "n1",
+          "metadata": {
+            "xpath": "/html[1]/head[1]",
+            "parent_xpath": "/html[1]",
+            "tag": "head",
+            "text": "/* Style applied to the root element */\n.saltInput {\n  align-items: center;\n  background: var(--saltInput-background, var(--input-background));\n  border-radius: var(--salt-palette-corner-weak, 0);\n  c\u2026",
+            "attrs": {},
+            "formAttrs": {},
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "visible": false,
+            "path": "html#mcp-layout > head",
+            "local_id": "n1",
+            "state": {
+              "tabindex": -1,
+              "display": "none",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "none",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 2,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
+        },
+        {
+          "node_id": "n1003",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[38]/div[1]/div[1]/div[2]/div[1]/button[1]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]/div[1]/a[38]/div[1]/div[1]/div[2]/div[1]",
+            "tag": "button",
+            "text": "",
+            "attrs": {
+              "id": "GPS-995083624-0",
+              "data-dpa-asset-meta-component_id": "l2-markets_feed_unified-s&t",
+              "data-dpa-asset-meta-component_version": "1.0",
+              "data-testid": "copy-button",
+              "data-dpa-event.execute.origin_label": "Copy Link",
+              "type": "button",
+              "class": "saltButton saltButton-secondary saltButton-transparent saltButton-neutral __linkedIcon__12v8c linkedIcon"
+            },
+            "formAttrs": {
+              "type": "button"
+            },
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "visible": false,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.article-stack-content > div > div.marketsInsightsST > div#sales-trading-wrapper > a#GPS-995083624-0 > div.commentaryContent > div.saltFlexLayout > div.saltFlexLayout > div.saltFlexItem > button#GPS-995083624-0",
+            "local_id": "n1003",
+            "state": {
+              "disabled": false,
+              "tabindex": 0,
+              "display": "none",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "600",
+              "display": "none",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 23,
+              "siblingIndex": 0,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "above"
+        },
+        {
+          "node_id": "n3005",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]",
+            "tag": "div",
+            "text": "SPOTLIGHT\nJPM | NAMR Equities Conference - Spec Sales\nJPM | NAMR Equities Conference Anna Cross, Group Finance Director moderated by Kian Abouhossein, Head of European Banks Equity Research, J.P. Morg\u2026",
+            "attrs": {
+              "class": "mcp_sub_container mcp_row_container"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 620.5,
+              "y": 0,
+              "width": 644.5,
+              "height": 5907.65625
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container",
+            "local_id": "n3005",
+            "state": {
+              "tabindex": -1,
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgb(234, 237, 239)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 9,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "right_of"
+        },
+        {
+          "node_id": "n3162",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[3]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[3]",
+            "tag": "div",
+            "text": "",
+            "attrs": {
+              "aria-atomic": "true",
+              "aria-live": "assertive"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 643.5,
+              "y": 831.578125,
+              "width": 1,
+              "height": 1
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.multimedia_tile > div",
+            "local_id": "n3162",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 12,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "right_of"
+        },
+        {
+          "node_id": "n4668",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[8]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/span[8]",
+            "tag": "div",
+            "text": "",
+            "attrs": {
+              "aria-atomic": "true",
+              "aria-live": "assertive"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 643.5,
+              "y": 2991.578125,
+              "width": 1,
+              "height": 1
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_sub_container > div.mcp_unified_column > span.marketing_tile > div",
+            "local_id": "n4668",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(22, 22, 22)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "12px",
+              "fontWeight": "400",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 12,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "right_of"
+        },
+        {
+          "node_id": "n46",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[4]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]",
+            "tag": "div",
+            "text": "Manage Feed",
+            "attrs": {
+              "class": "saltFlexLayout customizeMenu__wrapper"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 48,
+              "y": 164,
+              "width": 548.34375,
+              "height": 36
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.saltFlexLayout",
+            "local_id": "n46",
+            "state": {
+              "tabindex": -1,
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgb(255, 255, 255)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 14,
+              "siblingIndex": 3,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "overlapping_or_nearby"
+        },
+        {
+          "node_id": "n55",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[4]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[4]",
+            "tag": "div",
+            "text": "Manage Feed",
+            "attrs": {
+              "class": "saltFlexLayout"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 462.34375,
+              "y": 164,
+              "width": 134,
+              "height": 36
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.saltFlexLayout > div.saltFlexLayout",
+            "local_id": "n55",
+            "state": {
+              "tabindex": -1,
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "flex",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 15,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "overlapping_or_nearby"
+        },
+        {
+          "node_id": "n57",
+          "metadata": {
+            "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[4]/div[2]/div[2]",
+            "parent_xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]/div[1]/div[1]/div[1]/div[4]/div[2]",
+            "tag": "div",
+            "text": "Manage Feed",
+            "attrs": {
+              "class": "saltFlexItem customizeMenuButton__wrapper"
+            },
+            "formAttrs": {},
+            "rect": {
+              "x": 486.34375,
+              "y": 164,
+              "width": 110,
+              "height": 36
+            },
+            "visible": true,
+            "path": "html#mcp-layout > body > div.salt-theme > div.mcp-landing-flex-column-fill > div.mcp_home > div.mcp_body > div.mcp_main > div.mcp_container > div.mcp_feed_block > span.markets_feed_unified > div.salt-provider > div.mcpTheme > div.__marketsInsights__128f3 > div.saltFlexLayout > div.saltFlexLayout > div.saltFlexItem",
+            "local_id": "n57",
+            "state": {
+              "tabindex": -1,
+              "display": "block",
+              "visibility": "visible"
+            },
+            "style": {
+              "color": "rgb(0, 0, 0)",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "fontSize": "14px",
+              "fontWeight": "600",
+              "display": "block",
+              "visibility": "visible"
+            },
+            "hierarchy": {
+              "depth": 16,
+              "siblingIndex": 1,
+              "isShadow": false
+            },
+            "frameId": "frame-1",
+            "frameChain": "frame-1"
+          },
+          "spatial_relation": "overlapping_or_nearby"
+        }
+      ],
+      "frame_chain": [
+        "frame-1"
+      ],
+      "frame_details": [
+        {
+          "type": "iframe",
+          "frameId": "frame-1",
+          "frameName": "mcp-app-view-mcphomepage",
+          "frameUrl": "https://markets-uat.jpmorgan.com/mcp-home/",
+          "frameChain": "frame-1",
+          "isFrame": true,
+          "playwrightTarget": {
+            "type": "frame",
+            "selector": "mcp-app-view-mcphomepage"
+          }
+        }
+      ]
     }
   ]
-}``
+}
+
+``

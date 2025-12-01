@@ -29,9 +29,9 @@ async def main():
 
     # Step 1 — Embed all nodes
     engine.embed_nodes()
-
+    query = "Click on tab next to Sales & Trading"
     # Step 2 — Semantic search!
-    results = engine.search("Launch Button on Economic Calendar", top_k=5)
+    results = engine.search(query=query, top_k=5)
 
     print("Top search results:")
     for res in results:
@@ -44,17 +44,17 @@ async def main():
         locator = engine.generate_playwright_locator(nid)
         action = engine.detect_action_type(nid)
         print(nid, action, locator)
-        chain = traverser .get_full_node_chain(nid)
+        chain = traverser.get_full_node_chain(nid)
         with open(f"semantic_tree_kg_node_chain_{nid}.json", "w", encoding="utf-8") as f:
             json.dump(chain, f, indent=2)
 
     top_nodes = [r["node_id"] for r in results]
 
-    subtrees = []
-    for nid in top_nodes:
-        subtrees.append(traverser.build_hierarchical_subtree(nid))
-    with open("subtree.json", "w", encoding="utf-8") as f:
-        json.dump(subtrees, f, indent=2)
+    # subtrees = []
+    # for nid in top_nodes:
+    #     subtrees.append(traverser.build_hierarchical_subtree(nid))
+    # with open("subtree.json", "w", encoding="utf-8") as f:
+    #     json.dump(subtrees, f, indent=2)
 
     # prompt = traverser.prepare_llm_prompt("Click on Research button", top_nodes)
 
@@ -64,7 +64,7 @@ async def main():
     # with open("llm_prompt.json", "w", encoding="utf-8") as f:
     #     json.dump(prompt, f, indent=2)
 
-    prompt_context = traverser.build_context_for_llm(top_nodes)
+    prompt_context = traverser.build_subtree_context(top_nodes, query, engine)
     with open("llm_prompt_context.json", "w", encoding="utf-8") as f:
         json.dump(prompt_context, f, indent=2)
 

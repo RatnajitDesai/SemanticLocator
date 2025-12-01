@@ -14,6 +14,26 @@ class EmbeddingEngine:
         self.texts = []
         self.nid_order = []
 
+    def semantic_compare(self, query: str, text: str) -> float:
+        """Return cosine similarity between query and text embeddings."""
+        import numpy as np
+        emb_a = self.model.encode([query], convert_to_numpy=True)
+        emb_b = self.model.encode([text], convert_to_numpy=True)
+        self.faiss.normalize_L2(emb_a)
+        self.faiss.normalize_L2(emb_b)
+        return float(np.dot(emb_a, emb_b.T)[0][0])
+
+    def get_embedding(self, nid: str):
+        """Return existing embedding for any node using FAISS index."""
+        import numpy as np
+        idx = self.nid_order.index(nid)
+        return np.array(self.index.reconstruct(idx))  # no recompute
+
+    def semantic_compare(self, query_emb, text_emb) -> float:
+        """Cosine similarity fast."""
+        return float((query_emb @ text_emb.T).item())
+
+
     def compute_hash(self, text: str) -> str:
         import hashlib
         return hashlib.sha256(text.encode('utf-8')).hexdigest()
@@ -99,6 +119,38 @@ class EmbeddingEngine:
         self.index.add(embeddings)
         self.nid_order = [t[0] for t in texts]
         return True
+
+    def embed_changed_nodes(self, changed_nodes: List[str], cache_path='embedding_cache.json'):
+        import numpy as np
+
+        self.load_cache(cache_path)  # load existing cache
+        new_embeddings = []          
+        new_nid_order = []
+
+        for nid in changed_nodes:
+            meta = self.kg.node_metadata.get(nid, {})
+            text = self.build_node_text(meta)
+            h = self.compute_hash(text)
+
+            emb = self.model.encode([text], convert_to_numpy=True)[0]
+            self.cache[h] = emb.tolist()      # update cache
+            new_embeddings.append(emb)
+            new_nid_order.append(nid)
+
+        # Update FAISS only for changed nodes:
+        if self.index is not None:
+            arr = np.vstack(new_embeddings).astype('float32')
+            self.faiss.normalize_L2(arr)
+            self.index.add(arr)                      # incremental addition
+            self.nid_order.extend(new_nid_order)     # tracked
+        else:
+            # first build
+            self.embed_nodes(cache_path)
+
+        self.save_cache(cache_path)
+        return True
+
+
 
     def _heuristic_score(self, meta: Dict[str, Any], query: str) -> float:
         q = query.lower()
